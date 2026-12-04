@@ -1,4 +1,4 @@
- def main():
+def main():
     try:
         dollars = dollars_to_float(input("How much was the meal? "))
         percent = percent_to_float(input("What percentage would you like to tip? "))
@@ -9,11 +9,11 @@
 
 
 def dollars_to_float(d):
-    # Remove "$" from d and return it as a float
+    return float(d.replace("$", ""))
 
 
 def percent_to_float(p):
-    # Remove "%" from p, convert to float, and divide by 100
+    return float(p.replace("%", "")) / 100
 
 
 main()
